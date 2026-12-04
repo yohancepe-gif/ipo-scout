@@ -1,5 +1,16 @@
 {
- "generated_at": "2026-12-03T12:37:39Z",
+ "generated_at": "2026-12-04T19:07:04Z",
  "source": "Nasdaq official IPO calendar",
- "ipoCalendar": []
+ "ipoCalendar": [
+  {
+   "date": "2026-12-02",
+   "exchange": "NASDAQ Capital",
+   "name": "Research Alliance Corp V",
+   "numberOfShares": 6200000,
+   "price": "10.00",
+   "status": "priced",
+   "symbol": "RACV",
+   "totalSharesValue": 62000000.0
+  }
+ ]
 }
