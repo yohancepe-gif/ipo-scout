@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T18:44:13Z",
+ "generated_at": "2026-12-07T23:50:28Z",
  "source": "Nasdaq official IPO calendar",
  "ipoCalendar": [
   {
@@ -11,6 +11,16 @@
    "status": "priced",
    "symbol": "RACV",
    "totalSharesValue": 62000000.0
+  },
+  {
+   "date": "2026-12-04",
+   "exchange": "NASDAQ Global",
+   "name": "Football Manager SPAC Inc.",
+   "numberOfShares": 8000000,
+   "price": "10.00",
+   "status": "priced",
+   "symbol": "FBLLU",
+   "totalSharesValue": 80000000.0
   }
  ]
 }
