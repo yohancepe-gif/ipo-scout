@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T19:55:38Z",
+ "generated_at": "2026-12-17T16:37:55Z",
  "source": "Nasdaq official IPO calendar",
  "ipoCalendar": [
   {
@@ -21,6 +21,26 @@
    "status": "priced",
    "symbol": "FBLLU",
    "totalSharesValue": 80000000.0
+  },
+  {
+   "date": "2026-12-16",
+   "exchange": "NASDAQ Capital",
+   "name": "LIS Technologies Inc",
+   "numberOfShares": 3100000,
+   "price": "6.00",
+   "status": "priced",
+   "symbol": "LIS",
+   "totalSharesValue": 18600000.0
+  },
+  {
+   "date": "2026-12-16",
+   "exchange": "NYSE",
+   "name": "Kartoon Studios Acquisition Corp",
+   "numberOfShares": 11500000,
+   "price": "10.00",
+   "status": "priced",
+   "symbol": "KACQU",
+   "totalSharesValue": 115000000.0
   }
  ]
 }
