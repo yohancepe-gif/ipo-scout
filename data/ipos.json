@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T15:41:40Z",
+ "generated_at": "2026-12-21T19:49:41Z",
  "source": "Nasdaq official IPO calendar",
  "ipoCalendar": [
   {
@@ -41,6 +41,26 @@
    "status": "priced",
    "symbol": "KACQU",
    "totalSharesValue": 115000000.0
+  },
+  {
+   "date": "2026-12-18",
+   "exchange": "NASDAQ Global",
+   "name": "Laris Growth Acquisition Corp.",
+   "numberOfShares": 15000000,
+   "price": "10.00",
+   "status": "priced",
+   "symbol": "LARSU",
+   "totalSharesValue": 150000000.0
+  },
+  {
+   "date": "2026-12-18",
+   "exchange": "NASDAQ Capital",
+   "name": "Fairmount Biotech Opportunities Corp.",
+   "numberOfShares": 7500000,
+   "price": "10.00",
+   "status": "priced",
+   "symbol": "FFM",
+   "totalSharesValue": 75000000.0
   }
  ]
 }
